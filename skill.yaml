@@ -1,0 +1,10 @@
+apiVersion: ar.dev/v1alpha1
+kind: Skill
+metadata:
+  name: myskill
+spec:
+  title: myskill
+  description: 演示用技能，展示 skill 以 git 仓库形式注册到 AgentRegistry，并支持 arctl pull 拉取。
+  source:
+    repository:
+      url: https://github.com/374478234-png/myskill.git
